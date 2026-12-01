@@ -1,0 +1,36 @@
+# 模型预设表（火山引擎方舟 Agent Plan：专属接口 /api/plan/v3）
+# 切换模型只需修改命令行 --model 参数，无需改动智能体代码，保证消融实验变量干净。
+# 密钥从本地未跟踪文件 keys.env 或终端环境变量 ARK_API_KEY 读取，绝不写入本文件。
+
+ark_plan_doubao_pro:
+  provider: openai_compat
+  base_url: https://ark.cn-beijing.volces.com/api/plan/v3
+  model: doubao-seed-2.1-pro
+  api_key_env: ARK_API_KEY
+  vision: true
+  temperature: 0.2
+  max_tokens: 4096
+  timeout: 120
+  note: 火山引擎方舟 Agent Plan 旗舰执行模型（豆包 Seed 2.1 Pro）
+
+ark_plan_deepseek:
+  provider: openai_compat
+  base_url: https://ark.cn-beijing.volces.com/api/plan/v3
+  model: deepseek-v4.1-flash
+  api_key_env: ARK_API_KEY
+  vision: true
+  temperature: 0.2
+  max_tokens: 4096
+  timeout: 120
+  note: 火山引擎方舟 Agent Plan 轻量高速执行模型（DeepSeek V4.1 Flash）
+
+ark_plan_kimi:
+  provider: openai_compat
+  base_url: https://ark.cn-beijing.volces.com/api/plan/v3
+  model: kimi-k3.1-pro
+  api_key_env: ARK_API_KEY
+  vision: true
+  temperature: 1.0
+  max_tokens: 4096
+  timeout: 120
+  note: 火山引擎方舟 Agent Plan 独立第三方盲审裁判模型（Kimi K3.1 Pro，接口要求 temperature 为 1.0）

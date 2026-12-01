@@ -1,0 +1,14 @@
+# v1 加强外围框架：全部核心护栏打开，与 v0 构成“同模型、只换外围框架”的干净消融
+name: v1
+max_steps: 15
+use_user_memory: true
+use_agent_experience: true
+enable_som_overlay: true
+history_show_screen_change: true
+loop_detect: true
+loop_abort_repeats: 3
+completion_self_check: true
+context_compaction: true
+context_window_steps: 5
+prefer_local_tools_hint: true
+safety_gate_enabled: true

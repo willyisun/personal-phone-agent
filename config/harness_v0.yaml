@@ -1,0 +1,15 @@
+# v0 基线外围框架：关闭双域记忆、关闭界面变化反馈、关闭死循环检测、关闭完成前自检与上下文压缩
+# 用途：作为消融实验的对照组，暴露底座模型裸跑时的真实弱点（死循环、缺记忆、谎报成功）
+name: v0
+max_steps: 12
+use_user_memory: false
+use_agent_experience: false
+enable_som_overlay: true
+history_show_screen_change: false
+loop_detect: false
+loop_abort_repeats: 99
+completion_self_check: false
+context_compaction: false
+context_window_steps: 20
+prefer_local_tools_hint: false
+safety_gate_enabled: true

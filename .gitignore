@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+keys.env
+*.env
+!keys.env.example
+memory/local_notes.json
+memory/user_profile.local.yaml
+runs/*
+!runs/.gitkeep
+ADBKeyboard.apk
+.DS_Store

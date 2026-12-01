@@ -1,0 +1,10 @@
+# 用户域长期记忆（公开示例模板；个人真实信息可写入同目录 user_profile.local.yaml，已被 .gitignore 忽略）
+owner_name: 用户
+city: 北京
+home_address: 海淀区知春路地铁站附近
+office_address: 海淀区中关村软件园一期
+coffee_preference: 瑞幸生椰拿铁，少冰不额外加糖
+commute_mode: 驾车
+safety_boundaries:
+  - 涉及下单、付款、叫车确认、发送对外消息或删除数据时，必须停在确认前并向用户汇报
+  - 遇到密码或支付黑屏页时，立即停止自动操作并交还用户手动处理

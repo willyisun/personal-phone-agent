@@ -1,0 +1,11 @@
+# 常用中文应用名到安卓包名映射（可在真机上用 ./ppa doctor 补充设备实际包名）
+设置: com.android.settings
+时钟: com.android.alarmclock
+日历: com.android.calendar
+备忘录: com.android.notes
+高德地图: com.autonavi.minimap
+滴滴出行: com.sdu.didi.psnger
+美团: com.sankuai.meituan
+淘宝: com.taobao.taobao
+京东: com.jingdong.app.mall
+微信: com.tencent.mm
